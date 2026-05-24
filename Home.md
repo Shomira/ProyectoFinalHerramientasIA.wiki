@@ -12,15 +12,15 @@ Google Colab es una plataforma basada en la nube que permite ejecutar notebooks 
 from google.colab import drive
 drive.mount('/content/drive')`
 
-*** Pandas**
+* **Pandas**
 Pandas es una librería especializada en manipulación y análisis de datos estructurados. Proporciona estructuras como DataFrames que permiten organizar y procesar información eficientemente. Entre las principales funciones utilizadas se encuentran : a) Lectura de archivos CSV. b) Manipulación de tablas de datos. c) Unión de datasets. d)Limpieza y transformación de datos.
 `import pandas as pd`
 
-*** Pandas**
+* **SQLite3**
 SQLite3 es un sistema gestor de bases de datos relacional ligero y embebido. Creación de bases de datos. Entre las principales funciones utilizadas se encuentran : a) Almacenamiento estructurado de información. b) Consultas SQL. c) Integración con Python.
 `import sqlite3`
 
-*** Bokeh**
+* **Bokeh**
 
 
 | Columna | Tipo | Descripción |
