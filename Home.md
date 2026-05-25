@@ -61,6 +61,43 @@ Con ayuda de la librería Faker se generó un archivo CSV con datos simulados de
      * Transporte utilizado.
      * Gastos turísticos.
      * Nivel de satisfacción.
+* **3.3 Integración de Datos** 
+Posteriormente se realizó la unión de:
+Los datos almacenados en SQLite3.
+Los datos generados mediante Faker en el archivo CSV.
+El resultado fue un dataset unificado con las siguientes columnas:
+`edad                      int64
+pais_origen              object
+ciudad_ecuador           object
+tipo_viaje               object
+fecha_viaje              object
+transporte               object
+hospedaje                object
+personas_viaje            int64
+dias_estancia             int64
+pasajes                   int64
+costot_comida             int64
+gastos_extras             int64
+satisfaccion              int64
+id_ciudad                 int64
+provincia                object
+region                   object
+clima                    object
+altitud                   int64
+atractivo_principal      object
+id_hospedaje              int64
+categoria                object
+precio_noche_promedio     int64
+incluye_desayuno         object`
+
+* **3.4 Limpieza y Procesamiento de Datos** 
+Se realizó un proceso de validación y limpieza de datos para asegurar consistencia en el dataset final.
+
+* Actividades realizadas
+  * Verificación de tipos de datos.
+  * Revisión de valores nulos.
+  * Corrección de inconsistencias.
+  * Compatibilidad entre tablas y registros.
 
 | Columna | Tipo | Descripción |
 |---|---|---|
