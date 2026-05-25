@@ -38,7 +38,7 @@ Es una librería clásica de visualización de datos en Python. Entre las princi
 `import matplotlib.pyplot as plt`
 
 * **2.7 Faker** 
-Es una librería utilizada para generar datos ficticios automáticamente. Generación de registros simulados. Entre las principales funciones utilizadas se encuentran : a) Generación de registros simulados de cualquier tipo de datos requeridos. b) Producción de archivos CSV ficticios.
+Es una librería utilizada para generar datos ficticios automáticamente. Generación de registros simulados. Entre las principales funciones utilizadas se encuentran : a) Generación de registros simulados de cualquier tipo de datos requeridos. b) Producción de archivos CSV ficticios.\
 `from faker import Faker`
 
 * **2.8 Random** 
