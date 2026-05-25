@@ -8,8 +8,8 @@ El proyecto permitió aplicar distintas herramientas de manipulación, almacenam
 ## 2. Marco Teórico de las Tecnologías y Librerías Utilizadas
 * **2.1 Google Colab**
 Es una plataforma basada en la nube que permite ejecutar notebooks de Python sin necesidad de instalar software localmente. Facilita el acceso a recursos computacionales y la integración con Google Drive.  
-`#Acceso a google drive  
-from google.colab import drive  
+`#Acceso a google drive  \
+from google.colab import drive  \
 drive.mount('/content/drive')`
 
 * **2.2 Pandas**
