@@ -53,14 +53,14 @@ b) Detalle de hospedajes.
 * **3.2 Generación de Datos Ficticios** 
 Con ayuda de la librería Faker se generó un archivo CSV con datos simulados de turistas y el viaje realizado.
 
-* * **Información generada**
-* * Edad.
-* * País de origen.
-* * Ciudad visitada.
-* * Tipo de viaje.
-* * Transporte utilizado.
-* * Gastos turísticos.
-* * Nivel de satisfacción.
+ * **Información generada**
+ * Edad.
+ * País de origen.
+ * Ciudad visitada.
+ * Tipo de viaje.
+ * Transporte utilizado.
+ * Gastos turísticos.
+ * Nivel de satisfacción.
 
 | Columna | Tipo | Descripción |
 |---|---|---|
