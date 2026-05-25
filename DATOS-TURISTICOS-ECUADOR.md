@@ -8,9 +8,9 @@ El proyecto permitió aplicar distintas herramientas de manipulación, almacenam
 ## 2. Marco Teórico de las Tecnologías y Librerías Utilizadas
 * **2.1 Google Colab**
 Es una plataforma basada en la nube que permite ejecutar notebooks de Python sin necesidad de instalar software localmente. Facilita el acceso a recursos computacionales y la integración con Google Drive.  
-`#Acceso a google drive`\
-from google.colab import drive`\
-drive.mount('/content/drive')`
+  `#Acceso a google drive`\
+  `from google.colab import drive`\
+  `drive.mount('/content/drive')`
 
 * **2.2 Pandas**
 Es una librería especializada en manipulación y análisis de datos estructurados. Proporciona estructuras como DataFrames que permiten organizar y procesar información eficientemente. Entre las principales funciones utilizadas se encuentran : a) Lectura de archivos CSV. b) Manipulación de tablas de datos. c) Unión de datasets. d)Limpieza y transformación de datos.
@@ -24,9 +24,9 @@ Es un sistema gestor de bases de datos relacional ligero y embebido. Creación d
 Bokeh es una librería de visualización interactiva para Python orientada a gráficos dinámicos. Entre las principales funciones utilizadas se encuentran : 
 a)Creación de gráficos interactivos. b) Visualización dinámica de datos turísticos. c) Representación estadística avanzada.
 
-`from bokeh.plotting import figure, show`\
-`from bokeh.io import output_notebook`\
-`from bokeh.models import ColumnDataSource`
+  `from bokeh.plotting import figure, show`\
+  `from bokeh.io import output_notebook`\
+  `from bokeh.models import ColumnDataSource`
 
 * **2.5 PyGWalker** 
 Es una herramienta que transforma DataFrames de Pandas en interfaces gráficas de exploración visual similar a una plataforma de inteligencia de negocios y análisis visual de datos. Entre las principales funciones utilizadas se encuentran : a) Exploración visual de datos. b)Creación automática de dashboards. c) Análisis interactivo.
