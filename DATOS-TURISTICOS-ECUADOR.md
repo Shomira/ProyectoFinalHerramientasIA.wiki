@@ -140,7 +140,46 @@ a) Matplotlib. b) Bokeh. c) PyGWalker.
   * Ciudades más visitadas.
   * Distribución de hospedajes.
   * Medios de transporte más utilizados.
-![Texto alternativo](https://github.com/Shomira/ProyectoFinalHerramientasIA/blob/main/images/bokeh_plo_Tipos%20de%20viaje.png)
+### Grafica 1 : Tipos de viaje
+#### La gráfica muestra la distribución de los diferentes tipos de viaje realizados por los turistas. Se observa la preferencia por tema de vacaciones y visitar a la familia 
+![TIPOS DE VIAJE](https://github.com/Shomira/ProyectoFinalHerramientasIA/blob/main/images/bokeh_plo_Tipos%20de%20viaje.png "Tipos de viaje")
+
+### Grafica 2 : Distribución por edades
+#### La mayor concentración de turistas se encuentra alrededor de los 50 años, mientras que los grupos de 30 y 40 años muestran menor frecuencia. Esto indica que el turismo en la muestra está más asociado a adultos.
+
+![TIPOS DE VIAJE](https://github.com/Shomira/ProyectoFinalHerramientasIA/blob/main/images/matplotlib_distribucionedades.png "Distribución por edades")
+
+### Grafica 3 : Gasto comida por región
+### El gasto promedio en comida es más alto en la Sierra, seguido por la Amazonía y la Costa. Esto refleja diferencias en hábitos de consumo y posiblemente en costos de vida entre regiones.
+
+![TIPOS DE VIAJE](https://github.com/Shomira/ProyectoFinalHerramientasIA/blob/main/images/matplotlib_gastocomidaporregion.png "Gasto comida por región")
+
+### Grafica 4 : Número de turistas por mes
+#### La serie temporal muestra un aumento fuerte en junio 2025, con picos en octubre 2025 y enero 2026, seguido de una caída hacia mayo 2026.
+
+![TIPOS DE VIAJE](https://github.com/Shomira/ProyectoFinalHerramientasIA/blob/main/images/matplotlib_numturistas%20por%20mes.png "Turistas por mes")
+
+### Grafica 5 : Porcentaje gasto comida por ciudad
+#### Las ciudades con mayor proporción de gasto en comida son Otavalo y Loja, mientras que Cuenca y Baños tienen menor participación. Esto sugiere que el consumo alimenticio varía significativamente según la localidad.
+![TIPOS DE VIAJE](https://github.com/Shomira/ProyectoFinalHerramientasIA/blob/main/images/matplotlib_pie_promediogastocomidaciudad.png "Porcentaje gasto comida por ciudad")
+
+### Grafica 6 : Satisfacción vs precio por noche
+#### La dispersión indica que la satisfacción no depende linealmente del precio: hay niveles altos tanto en precios bajos como en intermedios, mientras que los precios más altos no garantizan mayor satisfacción. Esto refleja que la relación calidad-precio es clave en la experiencia turística.
+![TIPOS DE VIAJE](https://github.com/Shomira/ProyectoFinalHerramientasIA/blob/main/images/matplotlib_satisfaccion_bs_precio%20noche.png "Satisfacción vs precio")
+
+### Grafica 7 : Tabla gastos por provincia
+#### El gráfico muestra que Chimborazo y Imbabura lideran en gasto total, mientras que Zamora Chinchipe registra el menor nivel. Esto evidencia una concentración económica en provincias con mayor actividad turística y comercial.
+![TIPOS DE VIAJE](https://github.com/Shomira/ProyectoFinalHerramientasIA/blob/main/images/pywalker_gastos%20por%20provincia.png "Gastos por provincia")
+
+### Grafica 8 : Personas por tipo de transporte
+#### El gráfico muestra que el avión es el medio más utilizado, seguido por el bus, auto y motociclistas, mientras que ciclistas tiene menor participación.
+
+![TIPOS DE VIAJE](https://github.com/Shomira/ProyectoFinalHerramientasIA/blob/main/images/pywalker_numperson_tipotransporte.png "Personas por tipo de transporte")
+
+### Grafica 9 : Satisfacción por ciudad
+#### La tabla evidencia que Baños, Riobamba y Guayaquil concentran los mayores niveles de satisfacción, mientras que Pastaza y Zamora presentan los más bajos. 
+![TIPOS DE VIAJE](https://github.com/Shomira/ProyectoFinalHerramientasIA/blob/main/images/pywalker_satisfaccion_ciudad.png "Satisfacción por ciudad")
+
 
 ## 5. Conclusiones 
 * Google Colab facilitó el desarrollo del proyecto gracias a su integración con herramientas de análisis de datos y almacenamiento en la nube.
