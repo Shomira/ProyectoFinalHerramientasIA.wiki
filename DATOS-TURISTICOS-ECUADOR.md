@@ -7,9 +7,9 @@ Posteriormente, los datos fueron procesados y unificados en un único archivo CS
 El proyecto permitió aplicar distintas herramientas de manipulación, almacenamiento y visualización de datos, construyendo un flujo completo de trabajo desde la generación de información hasta su representación gráfica.
 ## 2. Marco Teórico de las Tecnologías y Librerías Utilizadas
 * **2.1 Google Colab**
-Es una plataforma basada en la nube que permite ejecutar notebooks de Python sin necesidad de instalar software localmente. Facilita el acceso a recursos computacionales y la integración con Google Drive.  \
-`#Acceso a google drive  \
-from google.colab import drive  \
+Es una plataforma basada en la nube que permite ejecutar notebooks de Python sin necesidad de instalar software localmente. Facilita el acceso a recursos computacionales y la integración con Google Drive.  
+`#Acceso a google drive  
+from google.colab import drive  
 drive.mount('/content/drive')`
 
 * **2.2 Pandas**
