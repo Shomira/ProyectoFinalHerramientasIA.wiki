@@ -142,6 +142,7 @@ a) Matplotlib. b) Bokeh. c) PyGWalker.
   * Medios de transporte más utilizados.
 ### Grafica 1 : Tipos de viaje
 #### La gráfica muestra la distribución de los diferentes tipos de viaje realizados por los turistas. Se observa la preferencia por tema de vacaciones y visitar a la familia 
+
 ![TIPOS DE VIAJE](https://github.com/Shomira/ProyectoFinalHerramientasIA/blob/main/images/bokeh_plo_Tipos%20de%20viaje.png "Tipos de viaje")
 
 ### Grafica 2 : Distribución por edades
@@ -150,7 +151,7 @@ a) Matplotlib. b) Bokeh. c) PyGWalker.
 ![TIPOS DE VIAJE](https://github.com/Shomira/ProyectoFinalHerramientasIA/blob/main/images/matplotlib_distribucionedades.png "Distribución por edades")
 
 ### Grafica 3 : Gasto comida por región
-### El gasto promedio en comida es más alto en la Sierra, seguido por la Amazonía y la Costa. Esto refleja diferencias en hábitos de consumo y posiblemente en costos de vida entre regiones.
+#### El gasto promedio en comida es más alto en la Sierra, seguido por la Amazonía y la Costa. Esto refleja diferencias en hábitos de consumo y posiblemente en costos de vida entre regiones.
 
 ![TIPOS DE VIAJE](https://github.com/Shomira/ProyectoFinalHerramientasIA/blob/main/images/matplotlib_gastocomidaporregion.png "Gasto comida por región")
 
@@ -161,14 +162,17 @@ a) Matplotlib. b) Bokeh. c) PyGWalker.
 
 ### Grafica 5 : Porcentaje gasto comida por ciudad
 #### Las ciudades con mayor proporción de gasto en comida son Otavalo y Loja, mientras que Cuenca y Baños tienen menor participación. Esto sugiere que el consumo alimenticio varía significativamente según la localidad.
+
 ![TIPOS DE VIAJE](https://github.com/Shomira/ProyectoFinalHerramientasIA/blob/main/images/matplotlib_pie_promediogastocomidaciudad.png "Porcentaje gasto comida por ciudad")
 
 ### Grafica 6 : Satisfacción vs precio por noche
 #### La dispersión indica que la satisfacción no depende linealmente del precio: hay niveles altos tanto en precios bajos como en intermedios, mientras que los precios más altos no garantizan mayor satisfacción. Esto refleja que la relación calidad-precio es clave en la experiencia turística.
+
 ![TIPOS DE VIAJE](https://github.com/Shomira/ProyectoFinalHerramientasIA/blob/main/images/matplotlib_satisfaccion_bs_precio%20noche.png "Satisfacción vs precio")
 
 ### Grafica 7 : Tabla gastos por provincia
 #### El gráfico muestra que Chimborazo y Imbabura lideran en gasto total, mientras que Zamora Chinchipe registra el menor nivel. Esto evidencia una concentración económica en provincias con mayor actividad turística y comercial.
+
 ![TIPOS DE VIAJE](https://github.com/Shomira/ProyectoFinalHerramientasIA/blob/main/images/pywalker_gastos%20por%20provincia.png "Gastos por provincia")
 
 ### Grafica 8 : Personas por tipo de transporte
@@ -183,11 +187,11 @@ a) Matplotlib. b) Bokeh. c) PyGWalker.
 
 ## 5. Conclusiones 
 * Google Colab facilitó el desarrollo del proyecto gracias a su integración con herramientas de análisis de datos y almacenamiento en la nube.
-* SQLite3 permitió gestionar información estructurada de manera eficiente y sencilla.
 * Faker fue útil para generar grandes volúmenes de datos simulados necesarios para el análisis.
 * La integración entre bases de datos y archivos CSV permitió construir un dataset completo y organizado.
 * Las herramientas de visualización ayudaron a interpretar los datos de forma clara e interactiva.
-* El proyecto demostró cómo distintas librerías de Python pueden integrarse para desarrollar soluciones de análisis de datos turísticos.
+* El proyecto demostró cómo varias librerías de Python pueden integrarse y facilitar el desarrollo de soluciones de análisis de datos turísticos.
+
 ## 6. Bibliografía
 
 * Bokeh Development Team. (2024). Bokeh documentation. Recuperado de <https://docs.bokeh.org/>
