@@ -6,21 +6,21 @@ Durante el desarrollo se trabajó con datos simulados relacionados con turistas,
 Posteriormente, los datos fueron procesados y unificados en un único archivo CSV para facilitar el análisis exploratorio y la generación de visualizaciones interactivas.
 El proyecto permitió aplicar distintas herramientas de manipulación, almacenamiento y visualización de datos, construyendo un flujo completo de trabajo desde la generación de información hasta su representación gráfica.
 ## 2. Marco Teórico de las Tecnologías y Librerías Utilizadas
-* **Google Colab**
+* **2.1 Google Colab**
 Es una plataforma basada en la nube que permite ejecutar notebooks de Python sin necesidad de instalar software localmente. Facilita el acceso a recursos computacionales y la integración con Google Drive.\n
 `#Acceso a google drive
 from google.colab import drive
 drive.mount('/content/drive')`
 
-* **Pandas**
+* **2.2 Pandas**
 Es una librería especializada en manipulación y análisis de datos estructurados. Proporciona estructuras como DataFrames que permiten organizar y procesar información eficientemente. Entre las principales funciones utilizadas se encuentran : a) Lectura de archivos CSV. b) Manipulación de tablas de datos. c) Unión de datasets. d)Limpieza y transformación de datos.
 `import pandas as pd`
 
-* **SQLite3**
+* **2.3 SQLite3**
 Es un sistema gestor de bases de datos relacional ligero y embebido. Creación de bases de datos. Entre las principales funciones utilizadas se encuentran : a) Almacenamiento estructurado de información. b) Consultas SQL. c) Integración con Python.
 `import sqlite3`
 
-* **Bokeh**
+* **2.4 Bokeh**
 Bokeh es una librería de visualización interactiva para Python orientada a gráficos dinámicos. Entre las principales funciones utilizadas se encuentran : 
 a)Creación de gráficos interactivos. b) Visualización dinámica de datos turísticos. c) Representación estadística avanzada.
 
@@ -28,10 +28,39 @@ a)Creación de gráficos interactivos. b) Visualización dinámica de datos tur�
 `from bokeh.io import output_notebook`\n
 `from bokeh.models import ColumnDataSource`\n
 
-* **PyGWalker** 
+* **2.5 PyGWalker** 
 Es una herramienta que transforma DataFrames de Pandas en interfaces gráficas de exploración visual similar a una plataforma de inteligencia de negocios y análisis visual de datos. Entre las principales funciones utilizadas se encuentran : a) Exploración visual de datos. b)Creación automática de dashboards. c) Análisis interactivo.
 `import pygwalker as pyg
 pyg.walk(df)`
+
+* **2.6 Matplotlib** 
+Es una librería clásica de visualización de datos en Python. Entre las principales funciones utilizadas se encuentran : a)Creación de gráficos estadísticos. b) Histogramas. c) Gráficos de barras y líneas.
+`import matplotlib.pyplot as plt`
+
+* **2.7 Faker** 
+Es una librería utilizada para generar datos ficticios automáticamente. Generación de registros simulados. Entre las principales funciones utilizadas se encuentran : a) Generación de registros simulados de cualquier tipo de datos requeridos. b) Producción de archivos CSV ficticios.
+`from faker import Faker`
+
+* **2.8 Random** 
+La librería permite generar valores aleatorios. Entre las principales funciones utilizadas se encuentran : a) Selección aleatoria de datos. b) Simulación de comportamientos turísticos. c) Variabilidad en registros generados.
+`import random`
+
+## 3. Descripción de los pasos realizados en el proyecto
+* **3.1 Creación de la Base de Datos** 
+Se creó una base de datos utilizando SQLite3 dentro de Google Colab. En esta base se almacenó información relacionada con:
+a) Detalle de ciudades del Ecuador.
+b) Detalle de hospedajes.
+* **3.2 Generación de Datos Ficticios** 
+Con ayuda de la librería Faker se generó un archivo CSV con datos simulados de turistas y el viaje realizado.
+
+* * **Información generada**
+* * Edad.
+* * País de origen.
+* * Ciudad visitada.
+* * Tipo de viaje.
+* * Transporte utilizado.
+* * Gastos turísticos.
+* * Nivel de satisfacción.
 
 | Columna | Tipo | Descripción |
 |---|---|---|
