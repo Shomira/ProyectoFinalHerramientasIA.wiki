@@ -140,7 +140,7 @@ a) Matplotlib. b) Bokeh. c) PyGWalker.
   * Ciudades más visitadas.
   * Distribución de hospedajes.
   * Medios de transporte más utilizados.
-# VISUALZIACIONES INCLUIR 
+![Texto alternativo](https://github.com/Shomira/ProyectoFinalHerramientasIA/blob/main/images/bokeh_plo_Tipos%20de%20viaje.png)
 
 ## 5. Conclusiones 
 * Google Colab facilitó el desarrollo del proyecto gracias a su integración con herramientas de análisis de datos y almacenamiento en la nube.
