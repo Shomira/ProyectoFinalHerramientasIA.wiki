@@ -67,8 +67,9 @@ Los datos almacenados en SQLite3.
 Los datos generados mediante Faker en el archivo CSV.
 El resultado fue un dataset unificado con las siguientes columnas:
 | Columna | Tipo |
-|edad | int64|
-| pais_origen   |            object|
+|---|---|
+|edad|int64|
+| pais_origen|object|
 | ciudad_ecuador |           object|
 | tipo_viaje   |             object|
 | fecha_viaje  |             object|
