@@ -44,13 +44,40 @@ Es una librería utilizada para generar datos ficticios automáticamente. Genera
 * **2.8 Random** 
 La librería permite generar valores aleatorios. Entre las principales funciones utilizadas se encuentran : a) Selección aleatoria de datos. b) Simulación de comportamientos turísticos. c) Variabilidad en registros generados.
 `import random`
+## 3. Descripción del dataset usado
 
-## 3. Descripción de los pasos realizados en el proyecto
-* **3.1 Creación de la Base de Datos** 
+| Columna | Tipo | Descripción |
+|---|---|---|
+| `edad` | Numérica | Edad del turista que facilitó los datos |
+| `pais_origen` | Categórica | País de procedencia del turista |
+| `ciudad_ecuador` | Categórica | Ciudad visitada en Ecuador (`Manta`, `Cuenca`, `Riobamba`, `Otavalo`, `Guayaquil`, `Quito`, `Pastaza`, `Loja`, `Zamora`, `Baños`) |
+| `tipo_viaje` | Categórica | Motivo del viaje (`Aventura`, `Negocios`, `Vacaciones`, `Estudio`, `Visita Familia`) |
+| `fecha_viaje` | Fecha | Fecha del viaje |
+| `transporte` | Categórica | Medio de transporte utilizado |
+| `hospedaje` | Categórica | Tipo de hospedaje (`Casa huéspedes`, `Hostal`, `Resort`, `Hotel`, `Airbnb`) |
+| `personas_viaje` | Numérica | Número de personas que viajan |
+| `dias_estancia` | Numérica | Cantidad de días de estancia |
+| `pasajes` | Numérica | Costo de pasajes |
+| `costo_comida` | Numérica | Gasto total en comida |
+| `gastos_extras` | Numérica | Otros gastos adicionales |
+| `satisfaccion` | Numérica | Nivel de satisfacción del viajero (escala 1–10) |
+| `id_ciudad` | Numérica | Identificador de ciudad |
+| `provincia` | Categórica | Provincia de Ecuador (`Manabí`, `Azuay`, `Chimborazo`, `Imbabura`, `Guayas`, `Pichincha`, `Pastaza`, `Loja`, `Zamora Chinchipe`, `Tungurahua`) |
+| `region` | Categórica | Región geográfica (`Costa`, `Sierra`, `Amazonía`) |
+| `clima` | Categórica | Tipo de clima predominante (`Cálido`, `Templado`, `Frío`, `Húmedo`, `Tropical`) |
+| `altitud` | Numérica | Altitud de la ciudad en metros sobre el nivel del mar (msnm) |
+| `atractivo_principal` | Categórica | Principal atractivo turístico |
+| `id_hospedaje` | Numérica | Identificador del hospedaje |
+| `categoria` | Categórica | Categoría del hospedaje (`Familiar`, `Económico`, `Lujo`, `4 estrellas`, `Privado`) |
+| `precio_noche_promedio` | Numérica | Precio promedio por noche |
+| `incluye_desay` | Categórica | Indica si el hospedaje incluye desayuno (`No`, `Sí`, `Depende`) |
+
+## 4. Descripción de los pasos realizados en el proyecto
+* **4.1 Creación de la Base de Datos** 
 Se creó una base de datos utilizando SQLite3 dentro de Google Colab. En esta base se almacenó información relacionada con:
 a) Detalle de ciudades del Ecuador.
 b) Detalle de hospedajes.
-* **3.2 Generación de Datos Ficticios** 
+* **4.2 Generación de Datos Ficticios** 
 Con ayuda de la librería Faker se generó un archivo CSV con datos simulados de turistas y el viaje realizado.
 
  * **Información generada**
@@ -61,7 +88,7 @@ Con ayuda de la librería Faker se generó un archivo CSV con datos simulados de
      * Transporte utilizado.
      * Gastos turísticos.
      * Nivel de satisfacción.
-* **3.3 Integración de Datos** 
+* **4.3 Integración de Datos** 
 Posteriormente se realizó la unión de:
 Los datos almacenados en SQLite3.
 Los datos generados mediante Faker en el archivo CSV.
@@ -93,7 +120,7 @@ El resultado fue un dataset unificado con las siguientes columnas:
 | precio_noche_promedio | int64  |
 | incluye_desayuno      | object |
 
-* **3.4 Limpieza y Procesamiento de Datos** 
+* **4.4 Limpieza y Procesamiento de Datos** 
 Se realizó un proceso de validación y limpieza de datos para asegurar consistencia en el dataset final.
 
 * Actividades realizadas
@@ -102,28 +129,33 @@ Se realizó un proceso de validación y limpieza de datos para asegurar consiste
   * Corrección de inconsistencias.
   * Compatibilidad entre tablas y registros.
 
-| Columna | Tipo | Descripción |
-|---|---|---|
-| `edad` | Numérica | Edad del turista que facilitó los datos |
-| `pais_origen` | Categórica | País de procedencia del turista |
-| `ciudad_ecuador` | Categórica | Ciudad visitada en Ecuador (`Manta`, `Cuenca`, `Riobamba`, `Otavalo`, `Guayaquil`, `Quito`, `Pastaza`, `Loja`, `Zamora`, `Baños`) |
-| `tipo_viaje` | Categórica | Motivo del viaje (`Aventura`, `Negocios`, `Vacaciones`, `Estudio`, `Visita Familia`) |
-| `fecha_viaje` | Fecha | Fecha del viaje |
-| `transporte` | Categórica | Medio de transporte utilizado |
-| `hospedaje` | Categórica | Tipo de hospedaje (`Casa huéspedes`, `Hostal`, `Resort`, `Hotel`, `Airbnb`) |
-| `personas_viaje` | Numérica | Número de personas que viajan |
-| `dias_estancia` | Numérica | Cantidad de días de estancia |
-| `pasajes` | Numérica | Costo de pasajes |
-| `costo_comida` | Numérica | Gasto total en comida |
-| `gastos_extras` | Numérica | Otros gastos adicionales |
-| `satisfaccion` | Numérica | Nivel de satisfacción del viajero (escala 1–10) |
-| `id_ciudad` | Numérica | Identificador de ciudad |
-| `provincia` | Categórica | Provincia de Ecuador (`Manabí`, `Azuay`, `Chimborazo`, `Imbabura`, `Guayas`, `Pichincha`, `Pastaza`, `Loja`, `Zamora Chinchipe`, `Tungurahua`) |
-| `region` | Categórica | Región geográfica (`Costa`, `Sierra`, `Amazonía`) |
-| `clima` | Categórica | Tipo de clima predominante (`Cálido`, `Templado`, `Frío`, `Húmedo`, `Tropical`) |
-| `altitud` | Numérica | Altitud de la ciudad en metros sobre el nivel del mar (msnm) |
-| `atractivo_principal` | Categórica | Principal atractivo turístico |
-| `id_hospedaje` | Numérica | Identificador del hospedaje |
-| `categoria` | Categórica | Categoría del hospedaje (`Familiar`, `Económico`, `Lujo`, `4 estrellas`, `Privado`) |
-| `precio_noche_promedio` | Numérica | Precio promedio por noche |
-| `incluye_desay` | Categórica | Indica si el hospedaje incluye desayuno (`No`, `Sí`, `Depende`) |
+
+* **4.5 Generación de Visualizaciones**
+
+Finalmente se desarrollaron visualizaciones utilizando distintas librerías de Python. Herramientas utilizadas
+a) Matplotlib. b) Bokeh. c) PyGWalker.
+* **Visualizaciones realizadas**
+  * Análisis de gastos turísticos.
+  * Comparación de satisfacción de turistas.
+  * Ciudades más visitadas.
+  * Distribución de hospedajes.
+  * Medios de transporte más utilizados.
+# VISUALZIACIONES INCLUIR 
+
+## 5. Conclusiones 
+* Google Colab facilitó el desarrollo del proyecto gracias a su integración con herramientas de análisis de datos y almacenamiento en la nube.
+* SQLite3 permitió gestionar información estructurada de manera eficiente y sencilla.
+* Faker fue útil para generar grandes volúmenes de datos simulados necesarios para el análisis.
+* La integración entre bases de datos y archivos CSV permitió construir un dataset completo y organizado.
+* Las herramientas de visualización ayudaron a interpretar los datos de forma clara e interactiva.
+* El proyecto demostró cómo distintas librerías de Python pueden integrarse para desarrollar soluciones de análisis de datos turísticos.
+## 6. Bibliografía
+
+* Bokeh Development Team. (2024). Bokeh documentation. Recuperado de <https://docs.bokeh.org/>
+* Faker Developers. (2024). Faker documentation. Recuperado de https://faker.readthedocs.io/
+* Google. (2024). Google Colaboratory. Recuperado de https://colab.research.google.com/
+* Hunter, J. D. (2007). Matplotlib: A 2D graphics environment. Computing in Science & Engineering, 9(3), 90–95. https://doi.org/10.1109/MCSE.2007.55
+* Kanaries. (2024). PyGWalker Documentation. Recuperado de https://docs.kanaries.net/pygwalker/
+* McKinney, W. (2022). Python for Data Analysis (3rd ed.). O’Reilly Media.
+* Python Software Foundation. (2024). sqlite3 — DB-API 2.0 interface for SQLite databases. Recuperado de https://docs.python.org/3/library/sqlite3.html
+* Reback, J., et al. (2024). Pandas documentation. Recuperado de https://pandas.pydata.org/docs/
